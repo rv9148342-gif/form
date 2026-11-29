@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Elements</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #dcebf5;
+            margin: 0;
+            padding: 20px;
+            color: black;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            margin: 25px 0;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 30px;
+            margin: 25px 0;
+        }
+
+        .container {
+            width: 70%;
+            margin: 20px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            font-size: 20px;
+            margin-top: 15px;
+            margin-bottom: 7px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="password"],
+        input[type="search"],
+        input[type="tel"],
+        input[type="url"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #777;
+            border-radius: 2px;
+            font-size: 16px;
+        }
+
+        input[type="checkbox"],
+        input[type="radio"] {
+            margin-top: 12px;
+            width: 16px;
+            height: 16px;
+        }
+
+        input[type="color"] {
+            width: 65px;
+            height: 35px;
+            margin-bottom: 15px;
+        }
+
+        input[type="range"] {
+            width: 160px;
+            margin: 15px 0;
+        }
+
+        input[type="file"] {
+            margin: 10px 0 15px;
+            font-size: 16px;
+        }
+
+        button,
+        input[type="submit"] {
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px 0;
+        }
+
+        button:hover,
+        input[type="submit"]:hover {
+            background-color: #388e3c;
+        }
+
+        .normal-button {
+            background-color: #eee;
+            color: black;
+            border: 1px solid #777;
+            padding: 5px 10px;
+            font-size: 16px;
+        }
+
+        .normal-button:hover {
+            background-color: #ddd;
+        }
+
+        .forgot {
+            color: blue;
+            font-size: 18px;
+        }
+
+        .radio-label {
+            display: block;
+            margin: 0;
+        }
+
+        @media(max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Rest of the Elements -->
+
+    <div class="container">
+
+        <h2>Rest of the elements</h2>
+
+        <form action="#" method="post">
+
+            <label>Text:</label>
+            <input type="text" name="text">
+
+            <label>Number:</label>
+            <input type="number" name="number" style="width: 30%;">
+
+            <label>Date:</label>
+            <input type="date" name="date" style="width: auto;">
+
+            <label>File:</label>
+            <input type="file" name="file">
+
+            <br>
+
+            <button type="reset" class="normal-button">
+                Reset
+            </button>
+
+            <br>
+
+            <button type="button" class="normal-button"
+                onclick="alert('Button Clicked!')">
+                Click Me
+            </button>
+
+            <label>Color:</label>
+            <input type="color" name="color">
+
+            <label>Range:</label>
+            <input type="range" name="range" min="0" max="100">
+
+            <label>Search:</label>
+            <input type="search" name="search" style="width: 30%;">
+
+            <label>Tel:</label>
+            <input type="tel" name="telephone" style="width: 30%;">
+
+            <label>URL:</label>
+            <input type="url" name="url" style="width: 30%;">
+
+            <br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+    </div>
+
+    <!-- Main Form -->
+
+    <h1>Form</h1>
+
+    <div class="container">
+
+        <form action="#" method="post">
+
+            <label>Username:</label>
+            <input type="text" name="username" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <input type="submit" value="Submit">
+
+        </form>
+    </div>
+
+    <!-- Additional Information -->
+
+    <h1>Additional Information</h1>
+
+    <div class="container">
+
+        <form action="#" method="post">
+
+            <input type="checkbox" name="newsletter">
+            <label class="radio-label">
+                Subscribe to newsletter
+            </label>
+
+            <br><br>
+
+            <input type="radio" name="gender" value="Male">
+            <label class="radio-label">Male</label>
+
+            <input type="radio" name="gender" value="Female">
+            <label class="radio-label">Female</label>
+
+            <br><br>
+
+            <label>Country:</label>
+
+            <select name="country">
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+                <option value="Canada">Canada</option>
+                <option value="Australia">Australia</option>
+            </select>
+
+            <label>Password:</label>
+            <input type="password" name="password" required>
+
+            <a href="#" class="forgot">Forgot Password?</a>
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+
+    </div>
+
+</body>
+</html>
